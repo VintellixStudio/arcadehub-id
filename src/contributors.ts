@@ -1,3 +1,4 @@
+
 // Kontributor Arcade Hub.
 //
 // Mau muncul di sini? Tambahkan dirimu lewat Pull Request:
@@ -62,5 +63,12 @@ export const CONTRIBUTORS: Contributor[] = [
     web: 'https://hopingharfi.com/',
     bio: 'Peserta Google Cloud Arcade 2026 yang bantu peningkatan UI/UX Arcade Hub.',
     tags: ['Frontend Engineer', 'UI/UX'],
+  },
+  {
+    name: 'Vincentius Indrayanto',
+    github: 'VintellixStudio',
+    web: '',
+    bio: 'Google Cloud Arcade 2026 participant contributing to community tools, cloud automation, and software engineering.',
+    tags: ['Cloud', 'Automation', 'Engineering'],
   },
 ]
